@@ -1,0 +1,72 @@
+# ========================== IntelliJ IDEA 相关 ==========================
+# IDEA 项目配置目录
+.idea/
+# 项目编译后的文件
+*.iml
+*.iws
+*.ipr
+out/
+target/
+src/test/
+# 本地配置文件（如数据库密码等敏感信息）
+*.properties
+!*.xml
+!application*.properties
+!application*.yml
+!application*.yaml
+
+# ========================== Spring 项目通用 ==========================
+# Maven/Gradle 构建缓存
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+# Maven 本地仓库缓存
+.mvn/
+mvnw
+mvnw.cmd
+
+# ========================== 操作系统通用 ==========================
+# Windows 系统
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+# macOS 系统
+.DS_Store
+.AppleDouble
+.LSOverride
+# Linux 系统
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ========================== 日志与临时文件 ==========================
+# 日志文件
+logs/
+*.log
+*.log.*
+*.tmp
+*.bak
+# 缓存文件
+*.swp
+*.swo
+# 自定义临时目录
+temp/
+tmp/
+
+# ========================== 敏感/本地配置 ==========================
+# 本地配置（避免提交数据库密码、密钥等）
+config/local/
+*.secret
+*.key
+# IDE 运行配置
+run/
